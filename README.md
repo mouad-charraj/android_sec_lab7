@@ -38,3 +38,7 @@ Les images conservees dans ce dossier correspondent uniquement aux etapes cohere
 
 ## Conclusion
 Le socle technique necessaire pour l'etape 7 a ete mis en place et DIVA a deja ete chargee dans MobSF en mode statique et dynamique. Les captures montrent un environnement fonctionnel et une instrumentation Frida deja activee sur l'application.
+
+
+<img width="1834" height="983" alt="Capture d&#39;écran 2026-05-02 101352" src="https://github.com/user-attachments/assets/2fc0f6ad-83a0-41bb-8aac-8e902765f45d" />
+
